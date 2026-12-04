@@ -1,8 +1,8 @@
 # Bitcoin Price Call: One Number, One Case
 
-[![Competition](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![Rank](https://make.fun/badge/leosweet/bitcoin-price-call-entry/rank.svg)](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![Reward](https://make.fun/badge/leosweet/bitcoin-price-call-entry/reward.svg)](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![make.fun · u-azazex-bitcoin-price-call-one-number-one-case-95e06b78](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leosweet/bitcoin-price-call-entry/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leosweet/bitcoin-price-call-entry/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
 
 Entry for the [Bitcoin Price Call: One Number, One Case](https://make.fun/competitions/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) bounty on [make.fun](https://make.fun/r/zhhxa80s) (referral code: `zhhxa80s`).
 
